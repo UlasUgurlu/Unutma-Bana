@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unutma Bana</string>
+    
+    <!-- Bildirim Kanal İsimleri -->
+    <string name="channel_general_name">Genel Hatırlatıcılar</string>
+    <string name="channel_general_description">Genel amaçlı hatırlatıcı bildirimleri</string>
+    <string name="channel_health_name">Sağlık Hatırlatıcıları</string>
+    <string name="channel_health_description">İlaç ve sağlık bakımı için hatırlatıcı bildirimleri</string>
+    <string name="channel_shopping_name">Alışveriş Hatırlatıcıları</string>
+    <string name="channel_shopping_description">Alışveriş listesi ve ürünler için hatırlatıcı bildirimleri</string>
+    <string name="channel_habit_name">Alışkanlık Hatırlatıcıları</string>
+    <string name="channel_habit_description">Günlük alışkanlıklar için hatırlatıcı bildirimleri</string>
+    
+    <!-- Ana Ekran -->
+    <string name="home_title">Hatırlatıcılar</string>
+    <string name="home_tab_upcoming">Yaklaşan</string>
+    <string name="home_tab_completed">Tamamlanan</string>
+    <string name="home_tab_missed">Kaçırılan</string>
+    <string name="home_empty_state">Henüz hatırlatıcı eklemediniz</string>
+    <string name="home_add_reminder">Hatırlatıcı Ekle</string>
+    
+    <!-- Arkadaşlar -->
+    <string name="friends_title">Arkadaşlar</string>
+    <string name="friends_map_title">Arkadaş Konumları</string>
+    <string name="friends_shared_reminders_title">Paylaşılan Hatırlatıcılar</string>
+    <string name="friends_add">Arkadaş Ekle</string>
+    <string name="friends_empty_state">Henüz arkadaşınız yok</string>
+    <string name="friends_empty_description">Arkadaş ekleyerek konumlarını ve hatırlatıcılarını paylaşın</string>
+    <string name="friends_location_sharing">Konum Paylaşımı</string>
+    <string name="friends_reminder_sharing">Hatırlatıcı Paylaşımı</string>
+    <string name="friends_connection_request">Bağlantı İsteği</string>
+    <string name="friends_connection_accept">Kabul Et</string>
+    <string name="friends_connection_decline">Reddet</string>
+    <string name="friends_remove">Arkadaşı Çıkar</string>
+    <string name="friends_view_location">Konumu Gör</string>
+    <string name="friends_view_reminders">Hatırlatıcıları Gör</string>
+    
+    <!-- Hatırlatıcı Tipleri -->
+    <string name="reminder_type_time">Zaman Tabanlı</string>
+    <string name="reminder_type_location">Konum Tabanlı</string>
+    <string name="reminder_type_qr">QR Kod</string>
+    <string name="reminder_type_nfc">NFC</string>
+    <string name="reminder_type_habit">Alışkanlık</string>
+    
+    <!-- Hatırlatıcı Detayları -->
+    <string name="reminder_title_hint">Başlık</string>
+    <string name="reminder_notes_hint">Notlar</string>
+    <string name="reminder_save">Kaydet</string>
+    <string name="reminder_cancel">İptal</string>
+    <string name="reminder_delete">Sil</string>
+    <string name="reminder_select_type">Hatırlatıcı Türü Seçin</string>
+    
+    <!-- Konum Seçimi -->
+    <string name="location_title">Konum Seçin</string>
+    <string name="location_search_hint">Konum Ara</string>
+    <string name="location_radius">Yarıçap: %1$d metre</string>
+    <string name="location_entry">Giriş</string>
+    <string name="location_exit">Çıkış</string>
+    <string name="location_both">Giriş ve Çıkış</string>
+    <string name="location_permission_required">Bu özellik için konum izni gereklidir</string>
+    
+    <!-- QR/NFC -->
+    <string name="qr_scan_title">QR Kod Tarayın</string>
+    <string name="qr_scan_instructions">Hatırlatıcıyı bağlamak için QR kodu kamera çerçevesine getirin</string>
+    <string name="nfc_scan_title">NFC Etiketi Okutun</string>
+    <string name="nfc_scan_instructions">Hatırlatıcıyı bağlamak için NFC etiketini telefonunuza yaklaştırın</string>
+    <string name="nfc_write_title">NFC Etiketine Yaz</string>
+    <string name="nfc_write_instructions">Hatırlatıcıyı yazmak için NFC etiketini telefonunuza yaklaştırın</string>
+    <string name="scan_permission_required">Bu özellik için kamera izni gereklidir</string>
+    <string name="nfc_not_supported">Cihazınız NFC desteklemiyor</string>
+    
+    <!-- Alışkanlık Ayarları -->
+    <string name="habit_frequency">Frekans</string>
+    <string name="habit_daily">Günlük</string>
+    <string name="habit_weekly">Haftalık</string>
+    <string name="habit_monthly">Aylık</string>
+    <string name="habit_custom">Özel</string>
+    <string name="habit_smart_suggestions">Akıllı Öneriler</string>
+    <string name="habit_streak">Seri: %1$d</string>
+    
+    <!-- Bildirim İşlemleri -->
+    <string name="action_complete">Tamamla</string>
+    <string name="action_snooze">Ertele</string>
+    <string name="action_open">Aç</string>
+    
+    <!-- Ayarlar -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_notifications">Bildirimler</string>
+    <string name="settings_default_snooze_time">Varsayılan Erteleme Süresi</string>
+    <string name="settings_dark_mode">Karanlık Mod</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_export_data">Verileri Dışa Aktar</string>
+    <string name="settings_import_data">Verileri İçe Aktar</string>
+    <string name="settings_privacy">Gizlilik Politikası</string>
+    
+    <!-- İzinler ve Onboarding -->
+    <string name="onboarding_welcome">Unutma Bana\'ya Hoş Geldiniz</string>
+    <string name="onboarding_location_title">Konum Tabanlı Hatırlatıcılar</string>
+    <string name="onboarding_location_description">Doğru yerdeyken hatırlatıcılar alın</string>
+    <string name="onboarding_qr_nfc_title">QR ve NFC Etiketleri</string>
+    <string name="onboarding_qr_nfc_description">Nesneleri hatırlatıcılarla eşleştirin</string>
+    <string name="onboarding_habits_title">Alışkanlık Takibi</string>
+    <string name="onboarding_habits_description">Alışkanlıklarınızı oluşturun ve takip edin</string>
+    <string name="onboarding_permissions_title">İzinler</string>
+    <string name="onboarding_permissions_description">Tüm özellikleri kullanmak için aşağıdaki izinleri verin</string>
+    <string name="onboarding_get_started">Başlayın</string>
+    <string name="permission_location">Konum</string>
+    <string name="permission_camera">Kamera</string>
+    <string name="permission_notification">Bildirimler</string>
+    
+    <!-- Hata Mesajları -->
+    <string name="error_location_services_disabled">Konum servisleri kapalı</string>
+    <string name="error_geofence_too_many">Çok fazla konum hatırlatıcısı (maksimum 100)</string>
+    <string name="error_title_empty">Başlık boş olamaz</string>
+    <string name="error_generic">Bir hata oluştu. Lütfen tekrar deneyin.</string>
+    
+    <!-- Diyalog Mesajları -->
+    <string name="dialog_delete_title">Hatırlatıcıyı Sil</string>
+    <string name="dialog_delete_message">Bu hatırlatıcıyı silmek istediğinizden emin misiniz?</string>
+    <string name="dialog_confirm">Onayla</string>
+    <string name="dialog_cancel">İptal</string>
+</resources>

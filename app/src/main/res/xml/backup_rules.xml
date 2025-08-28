@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- 
+    Include/exclude rules for Android Auto Backup.
+    This file defines what data should be backed up and what should be excluded.
+    -->
+    
+    <!-- Include user preferences and settings -->
+    <include domain="sharedpref" path="." />
+    
+    <!-- Include database files -->
+    <include domain="database" path="." />
+    
+    <!-- Exclude sensitive data -->
+    <exclude domain="sharedpref" path="sensitive_prefs.xml" />
+    
+    <!-- Exclude cache files -->
+    <exclude domain="cache" path="." />
+    
+    <!-- Exclude temporary files -->
+    <exclude domain="file" path="temp/" />
+    
+    <!-- Include app-specific files that should be backed up -->
+    <include domain="file" path="reminders/" />
+    <include domain="file" path="user_data/" />
+</full-backup-content>
